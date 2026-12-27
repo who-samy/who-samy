@@ -21,7 +21,7 @@
 ### 🧰 Tech Stack, Tools & Skills
 
 <table align="center">
-<tr><th colspan="2">💻 Programming Languages</th></tr>
+<tr><th colspan="4">💻 Programming Languages</th></tr>
 <tr>
 <td align="center" width="90">
 <img src="https://skillicons.dev/icons?i=cpp" width="40" height="40" alt="C++"/><br>C++
@@ -29,9 +29,11 @@
 <td align="center" width="90">
 <img src="https://skillicons.dev/icons?i=python" width="40" height="40" alt="Python"/><br>Python
 </td>
+<td align="center" width="90">&nbsp;</td>
+<td align="center" width="90">&nbsp;</td>
 </tr>
 
-<tr><th colspan="2">🖥️ Operating Systems</th></tr>
+<tr><th colspan="4">🖥️ Operating Systems</th></tr>
 <tr>
 <td align="center" width="90">
 <img src="https://skillicons.dev/icons?i=linux" width="40" height="40" alt="Linux"/><br>Linux
@@ -39,6 +41,8 @@
 <td align="center" width="90">
 <img src="https://skillicons.dev/icons?i=ubuntu" width="40" height="40" alt="Ubuntu"/><br>Ubuntu
 </td>
+<td align="center" width="90">&nbsp;</td>
+<td align="center" width="90">&nbsp;</td>
 </tr>
 
 <tr><th colspan="4">🛡️ Cybersecurity Tools & Platforms</th></tr>
@@ -84,9 +88,7 @@
 <td align="center" width="90">
 <img src="https://cdn.simpleicons.org/tryhackme" width="40" height="40" alt="TryHackMe"/><br>TryHackMe
 </td>
-<td align="center" width="90">
-&nbsp;
-</td>
+<td align="center" width="90">&nbsp;</td>
 </tr>
 </table>
 
@@ -120,8 +122,8 @@
 <a href="https://profile.hackthebox.com/profile/019d860d-eaa7-7182-9740-85d8b467b6ac"><img src="https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Hack The Box"/></a><br/>
 <a href="https://x.com/who__samy"><img src="https://img.shields.io/badge/X%20(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a><br/>
 <a href="https://medium.com/@who-samy"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a><br/>
-<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>&nbsp;who__samy<br/>
-<a href="https://hamma.site/profile/V_X"><img src="https://img.shields.io/badge/Hamma-333333?style=for-the-badge" alt="Hamma"/></a>
+<img src="https://img.shields.io/badge/Discord-who____samy-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=5865F2" alt="Discord: who__samy"/><br/>
+<a href="https://hamma.site/profile/V_X"><img src="https://hamma.site/icon-192.png" width="20" height="20" style="vertical-align:middle;border-radius:4px;"/>&nbsp;<img src="https://img.shields.io/badge/HAMMA-333333?style=for-the-badge" alt="Hamma"/></a>
 </p>
 
 ---
