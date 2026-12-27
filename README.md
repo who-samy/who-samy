@@ -3,7 +3,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Web%20App%20Pentesting-red?style=flat-square" alt="focus-badge"/>
-  <img src="https://img.shields.io/badge/Goal-Bug%20Bounty%20Hunting-black?style=flat-square" alt="goal-badge"/>
+  <img src="https://img.shields.io/badge/Goal-Offensive%20Security-black?style=flat-square" alt="goal-badge"/>
   <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-grey?style=flat-square" alt="status-badge"/>
 </p>
 
