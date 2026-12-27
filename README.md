@@ -88,7 +88,9 @@
 <td align="center" width="90">
 <img src="https://cdn.simpleicons.org/tryhackme" width="40" height="40" alt="TryHackMe"/><br>TryHackMe
 </td>
-<td align="center" width="90">&nbsp;</td>
+<td align="center" width="90">
+<img src="https://cdn.simpleicons.org/hackthebox/9FEF00" width="40" height="40" alt="Hack The Box"/><br>Hack The Box
+</td>
 </tr>
 </table>
 
