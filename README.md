@@ -21,7 +21,7 @@
 ### 🧰 Tech Stack, Tools & Skills
 
 <table align="center">
-<tr><th colspan="4">💻 Programming Languages</th></tr>
+<tr><th colspan="2">💻 Programming Languages</th></tr>
 <tr>
 <td align="center" width="90">
 <img src="https://skillicons.dev/icons?i=cpp" width="40" height="40" alt="C++"/><br>C++
@@ -31,7 +31,7 @@
 </td>
 </tr>
 
-<tr><th colspan="4">🖥️ Operating Systems</th></tr>
+<tr><th colspan="2">🖥️ Operating Systems</th></tr>
 <tr>
 <td align="center" width="90">
 <img src="https://skillicons.dev/icons?i=linux" width="40" height="40" alt="Linux"/><br>Linux
@@ -84,6 +84,9 @@
 <td align="center" width="90">
 <img src="https://cdn.simpleicons.org/tryhackme" width="40" height="40" alt="TryHackMe"/><br>TryHackMe
 </td>
+<td align="center" width="90">
+&nbsp;
+</td>
 </tr>
 </table>
 
@@ -109,10 +112,17 @@
 
 ---
 
-### 📫 Reach Me
+### 🌐 Social Media
 
-- LinkedIn: [linkedin.com/in/who-samy](https://linkedin.com/in/who-samy)
-- TryHackMe: [tryhackme.com/p/whoSAMY](https://tryhackme.com/p/whoSAMY)
+<p align="center">
+<a href="https://www.linkedin.com/in/who-samy/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a><br/>
+<a href="https://tryhackme.com/p/whoSAMY"><img src="https://img.shields.io/badge/TryHackMe-D3263F?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/></a><br/>
+<a href="https://profile.hackthebox.com/profile/019d860d-eaa7-7182-9740-85d8b467b6ac"><img src="https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Hack The Box"/></a><br/>
+<a href="https://x.com/who__samy"><img src="https://img.shields.io/badge/X%20(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a><br/>
+<a href="https://medium.com/@who-samy"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a><br/>
+<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>&nbsp;who__samy<br/>
+<a href="https://hamma.site/profile/V_X"><img src="https://img.shields.io/badge/Hamma-333333?style=for-the-badge" alt="Hamma"/></a>
+</p>
 
 ---
 
