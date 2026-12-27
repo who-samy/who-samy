@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="300" alt="hacking cat"/>
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmJuOW56YTkyYTN2dDUwaGg4bzB6OTI0ZzFicXptZjdwaGVsYmwybyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YQitE4YNQNahy/giphy.gif" width="400" alt="hackerman"/>
 </p>
 
 ---
