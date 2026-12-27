@@ -18,6 +18,31 @@
 
 ---
 
+### 🧰 Tech Stack, Tools & Skills
+
+<table align="center">
+<tr><th colspan="2">💻 Programming Languages</th></tr>
+<tr>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++"/><br>C++
+</td>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python"/><br>Python
+</td>
+</tr>
+<tr><th colspan="2">🖥️ Operating Systems</th></tr>
+<tr>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux"/><br>Linux
+</td>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=ubuntu" width="48" height="48" alt="Ubuntu"/><br>Ubuntu
+</td>
+</tr>
+</table>
+
+---
+
 ### 🔭 Currently Studying
 
 - Access Control vulnerabilities (IDOR, Privilege Escalation)
@@ -29,7 +54,7 @@
 
 ---
 
-### 🛠️ Tools I Work With
+### 🛠️ Cybersecurity Tools I Work With
 
 `Burp Suite` `NMap` `GoBuster` `Subfinder` `ffuf` `httpx` `katana` `gau` `MetaSploit` `Hydra` `WireShark` `SQLMap`
 
