@@ -13,7 +13,6 @@
 
 - 🎓 Computer Science student, currently focused on **Web Application Penetration Testing**.
 - 🏴‍☠️ Working toward my first accepted bug bounty submission and a security internship.
-- 🧩 Part of **ZeroTrace**, a small team building security write-ups and internal training labs.
 - 📚 Trained at **RootX Academy** and through the **Cyber3rb Web Application Penetration Testing** course.
 - 🌱 Building my fundamentals step by step: networking, web requests/HTTP, then offensive web security.
 
@@ -32,7 +31,7 @@
 
 ### 🛠️ Tools I Work With
 
-`Burp Suite` `Subfinder` `ffuf` `httpx` `katana` `gau` `Amass` `Mantra`
+`Burp Suite` `NMap` `GoBuster` `Subfinder` `ffuf` `httpx` `katana` `gau` `MetaSploit` `Hydra`
 
 ---
 
@@ -52,4 +51,4 @@
 
 ---
 
-<p align="center"><i>"مجتهد" — consistent effort over flashy shortcuts.</i></p>
+<p align="center"><i>"Obsessed with understanding how things break — one vulnerability at a time."</i></p>
