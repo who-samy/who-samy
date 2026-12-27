@@ -7,9 +7,13 @@
   <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-grey?style=flat-square" alt="status-badge"/>
 </p>
 
+<p align="center">
+  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="300" alt="hacking cat"/>
+</p>
+
 ---
 
-### 🧠 About Me
+### <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHhzZ3g1NGFxcnp0OXo2ZzI2YTdwc2ZmZ2Jrbm14cWR1MDRpZW5vNyZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/kf4AFwCAYkubSrrSBJ/giphy.gif" width="24" height="24" style="vertical-align:middle;"/> About Me
 
 - 🎓 Computer Science student, currently focused on **Web Application Penetration Testing**.
 - 🏴‍☠️ Working toward my first accepted bug bounty submission and a security internship.
@@ -18,7 +22,7 @@
 
 ---
 
-### 🧰 Tech Stack, Tools & Skills
+### <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjF6M2RtNWJ3c2l3OHN1ZXR2dHFpMm85bWh1N3F6NjNxMHk0YTF2MiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/3iyKHMIKg5VWG6qHUm/giphy.gif" width="24" height="24" style="vertical-align:middle;"/> Tech Stack, Tools & Skills
 
 <table align="center">
 <tr><th colspan="4">💻 Programming Languages</th></tr>
@@ -96,7 +100,7 @@
 
 ---
 
-### 🔭 Currently Studying
+### <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MGo5OWV6bHNnNjB5Y2NmeDR1dWo1a2Jtc3p0eHplZG5xNnZrNmlwZSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/fLkD1ldzbSBeLJXQGY/giphy.gif" width="24" height="24" style="vertical-align:middle;"/> Currently Studying
 
 - Access Control vulnerabilities (IDOR, Privilege Escalation)
 - Business Logic Vulnerabilities
@@ -107,7 +111,7 @@
 
 ---
 
-### 📜 Learning Paths & Certifications
+### <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Nmp0Z3FkbWU4aTZ1bnY2N21zcnptdW1meWs4YnhpZXc2aWZseGl3YiZlcD12MV9zdGlja2Vyc190cmVuZGluZyZjdD1z/kSoQQslyFDGiMvX5Df/giphy.gif" width="24" height="24" style="vertical-align:middle;"/> Learning Paths & Certifications
 
 - TryHackMe — Pre Security (completed)
 - TryHackMe — Cyber Security 101 (completed)
@@ -116,7 +120,7 @@
 
 ---
 
-### 🌐 Social Media
+### <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cnVwdzVsZTIybzFxejdxNGhmcDVueXUwYzkya3dqbjB5NGppM2Z0ZSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/U2FkYOh6fgfGEXvpak/giphy.gif" width="24" height="24" style="vertical-align:middle;"/> Social Media
 
 <p align="center">
 <a href="https://www.linkedin.com/in/who-samy/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a><br/>
