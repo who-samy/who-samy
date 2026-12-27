@@ -21,31 +21,68 @@
 ### 🧰 Tech Stack, Tools & Skills
 
 <table align="center">
-<tr><th colspan="2">💻 Programming Languages</th></tr>
+<tr><th colspan="4">💻 Programming Languages</th></tr>
 <tr>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++"/><br>C++
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=cpp" width="40" height="40" alt="C++"/><br>C++
 </td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python"/><br>Python
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=python" width="40" height="40" alt="Python"/><br>Python
 </td>
 </tr>
-<tr><th colspan="2">🖥️ Operating Systems</th></tr>
+
+<tr><th colspan="4">🖥️ Operating Systems</th></tr>
 <tr>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux"/><br>Linux
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=linux" width="40" height="40" alt="Linux"/><br>Linux
 </td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=ubuntu" width="48" height="48" alt="Ubuntu"/><br>Ubuntu
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=ubuntu" width="40" height="40" alt="Ubuntu"/><br>Ubuntu
 </td>
 </tr>
-<tr><th colspan="2">🛡️ Cybersecurity Platforms</th></tr>
+
+<tr><th colspan="4">🛡️ Cybersecurity Tools & Platforms</th></tr>
 <tr>
-<td align="center" width="110">
-<img src="https://cdn.simpleicons.org/wireshark" width="48" height="48" alt="Wireshark"/><br>Wireshark
+<td align="center" width="90">
+<img src="https://cdn.simpleicons.org/burpsuite" width="40" height="40" alt="Burp Suite"/><br>Burp Suite
 </td>
-<td align="center" width="110">
-<img src="https://cdn.simpleicons.org/tryhackme" width="48" height="48" alt="TryHackMe"/><br>TryHackMe
+<td align="center" width="90">
+<img src="https://www.kali.org/tools/nmap/images/nmap-logo.svg" width="40" height="40" alt="NMap"/><br>NMap
+</td>
+<td align="center" width="90">
+<img src="https://www.kali.org/tools/gobuster/images/gobuster-logo.svg" width="40" height="40" alt="GoBuster"/><br>GoBuster
+</td>
+<td align="center" width="90">
+<img src="https://www.kali.org/tools/subfinder/images/subfinder-logo.svg" width="40" height="40" alt="Subfinder"/><br>Subfinder
+</td>
+</tr>
+<tr>
+<td align="center" width="90">
+<img src="https://raw.githubusercontent.com/ffuf/ffuf/master/_img/ffuf_run_logo_600.png" width="40" height="40" alt="ffuf"/><br>ffuf
+</td>
+<td align="center" width="90">
+<svg width="40" height="40" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<rect width="48" height="48" rx="8" fill="#141414"/>
+<text x="24" y="21" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#E3342F">&gt;_</text>
+<text x="24" y="37" text-anchor="middle" font-family="monospace" font-size="10" fill="#ffffff">httpx</text>
+</svg><br>httpx
+</td>
+<td align="center" width="90">
+<img src="https://cdn.simpleicons.org/metasploit/2596CD" width="40" height="40" alt="MetaSploit"/><br>MetaSploit
+</td>
+<td align="center" width="90">
+<img src="https://www.kali.org/tools/hydra/images/hydra-logo.svg" width="40" height="40" alt="Hydra"/><br>Hydra
+</td>
+</tr>
+<tr>
+<td align="center" width="90">
+<img src="https://cdn.simpleicons.org/wireshark" width="40" height="40" alt="Wireshark"/><br>Wireshark
+</td>
+<td align="center" width="90">
+<img src="https://www.kali.org/tools/sqlmap/images/sqlmap-logo.svg" width="40" height="40" alt="SQLMap"/><br>SQLMap
+</td>
+<td align="center" width="90">
+<img src="https://cdn.simpleicons.org/tryhackme" width="40" height="40" alt="TryHackMe"/><br>TryHackMe
 </td>
 </tr>
 </table>
@@ -60,12 +97,6 @@
 - CSRF / Same-Origin Policy (SOP) / CORS
 - Race Conditions
 - Working through **PortSwigger Web Security Academy** labs
-
----
-
-### 🛠️ Cybersecurity Tools I Work With
-
-`Burp Suite` `NMap` `GoBuster` `Subfinder` `ffuf` `httpx` `katana` `gau` `MetaSploit` `Hydra` `WireShark` `SQLMap`
 
 ---
 
