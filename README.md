@@ -1,5 +1,5 @@
-<h1 align="center">Hi, I'm Ahmed 👋</h1>
-<h3 align="center">Web Application Penetration Tester (in progress) | Computer Science Student</h3>
+<h1 align="center">Hi, I'm Ahmed Samy 👋</h1>
+<h3 align="center">Web Application Penetration Tester | Computer Science Student</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Web%20App%20Pentesting-red?style=flat-square" alt="focus-badge"/>
