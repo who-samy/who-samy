@@ -31,7 +31,7 @@
 
 ### 🛠️ Tools I Work With
 
-`Burp Suite` `NMap` `GoBuster` `Subfinder` `ffuf` `httpx` `katana` `gau` `MetaSploit` `Hydra`
+`Burp Suite` `NMap` `GoBuster` `Subfinder` `ffuf` `httpx` `katana` `gau` `MetaSploit` `Hydra` `WireShark`
 
 ---
 
