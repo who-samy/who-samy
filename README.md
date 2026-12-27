@@ -22,7 +22,7 @@
 
 ---
 
-### <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjF6M2RtNWJ3c2l3OHN1ZXR2dHFpMm85bWh1N3F6NjNxMHk0YTF2MiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/3iyKHMIKg5VWG6qHUm/giphy.gif" width="32" height="36" style="vertical-align:middle;"/> Tech Stack, Tools & Skills
+### <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NDRveHQ4b2dnanJlZjE3aHZuazRobW82b2gwb2tjbmhqYnZhOWhhcCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/GP1TJJSV4Ys1r64q2A/giphy.gif" width="36" height="36" style="vertical-align:middle;"/> Tech Stack, Tools & Skills
 
 <table align="center">
 <tr><th colspan="4">💻 Programming Languages</th></tr>
