@@ -39,6 +39,15 @@
 <img src="https://skillicons.dev/icons?i=ubuntu" width="48" height="48" alt="Ubuntu"/><br>Ubuntu
 </td>
 </tr>
+<tr><th colspan="2">🛡️ Cybersecurity Platforms</th></tr>
+<tr>
+<td align="center" width="110">
+<img src="https://cdn.simpleicons.org/wireshark" width="48" height="48" alt="Wireshark"/><br>Wireshark
+</td>
+<td align="center" width="110">
+<img src="https://cdn.simpleicons.org/tryhackme" width="48" height="48" alt="TryHackMe"/><br>TryHackMe
+</td>
+</tr>
 </table>
 
 ---
