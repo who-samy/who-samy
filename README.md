@@ -112,11 +112,11 @@
 ---
 
 ### <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Nmp0Z3FkbWU4aTZ1bnY2N21zcnptdW1meWs4YnhpZXc2aWZseGl3YiZlcD12MV9zdGlja2Vyc190cmVuZGluZyZjdD1z/kSoQQslyFDGiMvX5Df/giphy.gif" width="32" height="36" style="vertical-align:middle;"/> Learning Paths & Certifications
-
+- TryHackMe — Jr Penetration Tester (in Progress)
 - TryHackMe — Pre Security (completed)
 - TryHackMe — Cyber Security 101 (completed)
-- RootX Academy — Level 1 Certificate
-- Cyber3rb — Web Application Penetration Testing
+- RootX Academy — Level 1 Certificate (completed)
+- Cyber3rb — Web Application Penetration Testing (completed)
 
 ---
 
