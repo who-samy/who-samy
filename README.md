@@ -25,30 +25,6 @@
 ### <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NDRveHQ4b2dnanJlZjE3aHZuazRobW82b2gwb2tjbmhqYnZhOWhhcCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/GP1TJJSV4Ys1r64q2A/giphy.gif" width="36" height="36" style="vertical-align:middle;"/> Tech Stack, Tools & Skills
 
 <table align="center">
-<tr><th colspan="4">💻 Programming Languages</th></tr>
-<tr>
-<td align="center" width="90">
-<img src="https://skillicons.dev/icons?i=cpp" width="40" height="40" alt="C++"/><br>C++
-</td>
-<td align="center" width="90">
-<img src="https://skillicons.dev/icons?i=python" width="40" height="40" alt="Python"/><br>Python
-</td>
-<td align="center" width="90">&nbsp;</td>
-<td align="center" width="90">&nbsp;</td>
-</tr>
-
-<tr><th colspan="4">🖥️ Operating Systems</th></tr>
-<tr>
-<td align="center" width="90">
-<img src="https://skillicons.dev/icons?i=linux" width="40" height="40" alt="Linux"/><br>Linux
-</td>
-<td align="center" width="90">
-<img src="https://skillicons.dev/icons?i=ubuntu" width="40" height="40" alt="Ubuntu"/><br>Ubuntu
-</td>
-<td align="center" width="90">&nbsp;</td>
-<td align="center" width="90">&nbsp;</td>
-</tr>
-
 <tr><th colspan="4">🛡️ Cybersecurity Tools & Platforms</th></tr>
 <tr>
 <td align="center" width="90">
@@ -96,6 +72,31 @@
 <img src="https://cdn.simpleicons.org/hackthebox/9FEF00" width="40" height="40" alt="Hack The Box"/><br>Hack The Box
 </td>
 </tr>
+
+<tr><th colspan="4">💻 Programming Languages</th></tr>
+<tr>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=cpp" width="40" height="40" alt="C++"/><br>C++
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=python" width="40" height="40" alt="Python"/><br>Python
+</td>
+<td align="center" width="90">&nbsp;</td>
+<td align="center" width="90">&nbsp;</td>
+</tr>
+
+<tr><th colspan="4">🖥️ Operating Systems</th></tr>
+<tr>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=linux" width="40" height="40" alt="Linux"/><br>Linux
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=ubuntu" width="40" height="40" alt="Ubuntu"/><br>Ubuntu
+</td>
+<td align="center" width="90">&nbsp;</td>
+<td align="center" width="90">&nbsp;</td>
+</tr>
+
 </table>
 
 ---
@@ -126,7 +127,6 @@
 <a href="https://www.linkedin.com/in/who-samy/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a><br/>
 <a href="https://tryhackme.com/p/whoSAMY"><img src="https://img.shields.io/badge/TryHackMe-D3263F?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/></a><br/>
 <a href="https://profile.hackthebox.com/profile/019d860d-eaa7-7182-9740-85d8b467b6ac"><img src="https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Hack The Box"/></a><br/>
-<a href="https://x.com/who__samy"><img src="https://img.shields.io/badge/X%20(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a><br/>
 <a href="https://medium.com/@who-samy"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a><br/>
 <img src="https://img.shields.io/badge/Discord-who____samy-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=5865F2" alt="Discord: who__samy"/><br/>
 <a href="https://hamma.site/profile/V_X"><img src="https://hamma.site/icon-192.png" width="20" height="20" style="vertical-align:middle;border-radius:4px;"/>&nbsp;<img src="https://img.shields.io/badge/HAMMA-333333?style=for-the-badge" alt="Hamma"/></a>
